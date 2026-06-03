@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+        .row{
+            display: flex;
+            justify-content: space-between;
+        }
+        .card-body{
+            
+    margin-left: 23px;
+    width: 500px; /* Adjust width for two cards with spacing */
+    /* 20px subtracted for margin and padding */
+    margin-bottom: 20px; /* Add margin between cards */
+    margin-top: 20px;
+    padding: 20px;
+    box-sizing: border-box; /* Include padding and border in the width */
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.card-body img{
+    width: 400px;
+}
+
+        
+    </style>
+</head>
+<body>
+    <div class="row">
+        <div class="col">
+          <div class="card">
+            <div class="card-body">
+                <div class="bike-image">
+                    <!-- Place the bike image here -->
+                    <img src="images/fascino-yellow.webp" alt="Bike Image">
+                </div>
+                <div class="bike-specs">
+                    <!-- Bike specifications -->
+                   
+                    <table class="spec-table">
+                <tr>
+                    <th>Parameters</th>
+                    <th>Specification</th>
+                </tr>
+                <tr>
+                    <td>Name:</td>
+                    <td><?php echo $row['name']; ?></td>
+                </tr>
+                <tr>
+                    <td>Modal:</td>
+                    <td><?php echo $row['modal']; ?></td>
+                </tr>
+                <tr>
+                    <td>Color:</td>
+                    <td><?php echo $row['color']; ?></td>
+                </tr>
+                <tr>
+                    <td>Engine:</td>
+                    <td><?php echo $row['engine']; ?></td>
+                </tr>
+                <tr>
+                    <td>Displacement:</td>
+                    <td><?php echo $row['displacement']; ?></td>
+                </tr>
+                <tr>
+                    <td>Bore & Stroke:</td>
+                    <td><?php echo $row['borestroke']; ?></td>
+                </tr>
+                <tr>
+                    <td>Compression Ratio:</td>
+                    <td><?php echo $row['compression ratio']; ?></td>
+                </tr>
+                <tr>
+                    <td>Horse power:</td>
+                    <td><?php echo $row['horsepower']; ?></td>
+                </tr>
+                <tr>
+                    <td>Torque:</td>
+                    <td><?php echo $row['torque']; ?></td>
+                </tr>
+                <tr>
+                    <td>Start System:</td>
+                    <td><?php echo $row['startsystem']; ?></td>
+                </tr>
+                <tr>
+                    <td>Transmission:</td>
+                    <td><?php echo $row['transmission']; ?></td>
+                </tr>
+                <tr>
+                    <td>Fuel:</td>
+                    <td><?php echo $row['fuel']; ?></td>
+                </tr>
+                <tr>
+                    <td>Seat Size:</td>
+                    <td><?php echo $row['seatsize']; ?></td>
+                </tr>
+                <tr>
+                    <td>Weight:</td>
+                    <td><?php echo $row['weight']; ?></td>
+                </tr>
+                <tr>
+                    <td>Cost:</td>
+                    <td><?php echo $row['cost']; ?></td>
+                </tr>
+            </table>
+            
+                </div>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card">
+            <div class="card-body">
+                <div class="bike-image">
+                    <!-- Place the bike image here -->
+                    <img src="images/fascino-yellow.webp" alt="Bike Image">
+                </div>
+                <div class="bike-specs">
+                    <!-- Bike specifications -->
+                   
+                    <table class="spec-table">
+                <tr>
+                    <th>Parameters</th>
+                    <th>Specification</th>
+                </tr>
+                <tr>
+                    <td>Name:</td>
+                    <td><?php echo $row['name']; ?></td>
+                </tr>
+                <tr>
+                    <td>Modal:</td>
+                    <td><?php echo $row['modal']; ?></td>
+                </tr>
+                <tr>
+                    <td>Color:</td>
+                    <td><?php echo $row['color']; ?></td>
+                </tr>
+                <tr>
+                    <td>Engine:</td>
+                    <td><?php echo $row['engine']; ?></td>
+                </tr>
+                <tr>
+                    <td>Displacement:</td>
+                    <td><?php echo $row['displacement']; ?></td>
+                </tr>
+                <tr>
+                    <td>Bore & Stroke:</td>
+                    <td><?php echo $row['borestroke']; ?></td>
+                </tr>
+                <tr>
+                    <td>Compression Ratio:</td>
+                    <td><?php echo $row['compression ratio']; ?></td>
+                </tr>
+                <tr>
+                    <td>Horse power:</td>
+                    <td><?php echo $row['horsepower']; ?></td>
+                </tr>
+                <tr>
+                    <td>Torque:</td>
+                    <td><?php echo $row['torque']; ?></td>
+                </tr>
+                <tr>
+                    <td>Start System:</td>
+                    <td><?php echo $row['startsystem']; ?></td>
+                </tr>
+                <tr>
+                    <td>Transmission:</td>
+                    <td><?php echo $row['transmission']; ?></td>
+                </tr>
+                <tr>
+                    <td>Fuel:</td>
+                    <td><?php echo $row['fuel']; ?></td>
+                </tr>
+                <tr>
+                    <td>Seat Size:</td>
+                    <td><?php echo $row['seatsize']; ?></td>
+                </tr>
+                <tr>
+                    <td>Weight:</td>
+                    <td><?php echo $row['weight']; ?></td>
+                </tr>
+                <tr>
+                    <td>Cost:</td>
+                    <td><?php echo $row['cost']; ?></td>
+                </tr>
+            </table>
+            
+                </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+</body>
+</html>
